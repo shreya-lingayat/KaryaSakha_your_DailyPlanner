@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>KaryaSakhi – Smart Task Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1> KaryaSakha</h1>
+  <p class="tagline">Track • Reflect • Improve</p>
+
+  <div class="add-task">
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <input type="time" id="reminderTime">
+    <button id="addBtn">Add</button>
+  </div>
+
+  <h3>📋 Tasks</h3>
+  <ul id="taskList"></ul>
+
+  <div class="stats">
+    <h3>📊 Productivity Insights</h3>
+    <p>✅ Completed Today: <span id="todayDone">0</span></p>
+    <p>❌ Missed Yesterday: <span id="yesterdayMissed">0</span></p>
+    <button id="weeklyBtn">View Weekly Missed Tasks</button>
+  </div>
+
+  <div id="weeklyMissedBox" class="hidden">
+    <h4>🗓 Missed Tasks This Week</h4>
+    <ul id="weeklyMissedList"></ul>
+  </div>
+</div>
+
+<script src="storage.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
